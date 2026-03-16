@@ -1,0 +1,13 @@
+# Binary
+*.exe
+*.exe~
+
+# Build output
+/dist/
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code local settings
+.claude/
